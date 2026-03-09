@@ -1,27 +1,147 @@
-# FinanzasPro
+Finanzas Pro
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Una aplicación web moderna y responsiva para la gestión de finanzas personales, construida con Angular y DaisyUI. Diseñada para ayudar a los usuarios a administrar sus ingresos, gastos, deudas e inversiones utilizando la regla financiera 50/30/20.
 
-## Development server
+✨ Características Principales
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Dashboard Interactivo: Resumen financiero general con gráfico circular (Donut Chart) generado 100% con CSS.
 
-## Code scaffolding
+Gestión de Transacciones: Control detallado de ingresos, gastos fijos y gastos variables.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Planificación y Deudas: Seguimiento de fondos de ahorro, inversiones y control de pago de deudas con fechas de vencimiento.
 
-## Build
+Persistencia de Datos: Autoguardado en el navegador usando localStorage de forma reactiva (no pierdes tus datos al recargar).
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Ajustes Dinámicos: Selección rápida de mes, año (inicializado con el año actual) y moneda (por defecto PEN - S/).
 
-## Running unit tests
+Diseño Responsivo: Interfaz ejecutiva y adaptable a móviles, tablets y escritorio usando el tema Corporate de DaisyUI.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+🛠️ Tecnologías Utilizadas
 
-## Running end-to-end tests
+Framework: Angular (Uso de Signals, Standalone Components y Control Flow)
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Estilos: Tailwind CSS
 
-## Further help
+UI Kit: DaisyUI
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Lenguaje: TypeScript
+
+🚀 Instalación y Uso Local
+
+Sigue estos pasos para levantar el proyecto en tu entorno local:
+
+Clonar o descargar el proyecto
+Asegúrate de tener toda la estructura de carpetas (models, services, components) dentro de src/app/.
+
+Instalar las dependencias
+Abre tu terminal en la carpeta raíz del proyecto y ejecuta:
+
+npm install
+
+
+Ejecutar el servidor de desarrollo
+Inicia la aplicación con Angular CLI:
+
+ng serve
+
+
+Abre tu navegador y navega a http://localhost:4200/. La aplicación se recargará automáticamente si realizas cambios en el código.
+
+📦 Despliegue en Producción (Vercel)
+
+Este proyecto está optimizado para ser alojado de forma gratuita y rápida. Recomendamos Vercel:
+
+Método 1: Vía GitHub (Recomendado)
+
+💰 Finanzas Pro
+
+Una aplicación web moderna y responsiva para la gestión de finanzas personales, construida con Angular y DaisyUI. Diseñada para ayudar a los usuarios a administrar sus ingresos, gastos, deudas e inversiones utilizando la regla financiera 50/30/20.
+
+✨ Características Principales
+
+Dashboard Interactivo: Resumen financiero general con gráfico circular (Donut Chart) generado 100% con CSS.
+
+Gestión de Transacciones: Control detallado de ingresos, gastos fijos y gastos variables.
+
+Planificación y Deudas: Seguimiento de fondos de ahorro, inversiones y control de pago de deudas con fechas de vencimiento.
+
+Persistencia de Datos: Autoguardado en el navegador usando localStorage de forma reactiva (no pierdes tus datos al recargar).
+
+Ajustes Dinámicos: Selección rápida de mes, año (inicializado con el año actual) y moneda (por defecto PEN - S/).
+
+Diseño Responsivo: Interfaz ejecutiva y adaptable a móviles, tablets y escritorio usando el tema Corporate de DaisyUI.
+
+🛠️ Tecnologías Utilizadas
+
+Framework: Angular (Uso de Signals, Standalone Components y Control Flow)
+
+Estilos: Tailwind CSS
+
+UI Kit: DaisyUI
+
+Lenguaje: TypeScript
+
+🚀 Instalación y Uso Local
+
+Sigue estos pasos para levantar el proyecto en tu entorno local:
+
+Clonar o descargar el proyecto Asegúrate de tener toda la estructura de carpetas (models, services, components) dentro de src/app/.
+
+Instalar las dependencias Abre tu terminal en la carpeta raíz del proyecto y ejecuta:
+
+npm install
+
+
+
+Ejecutar el servidor de desarrollo Inicia la aplicación con Angular CLI:
+
+ng serve
+
+
+
+Abre tu navegador y navega a http://localhost:4200/. La aplicación se recargará automáticamente si realizas cambios en el código.
+
+📦 Despliegue en Producción (Vercel)
+
+Este proyecto está optimizado para ser alojado de forma gratuita y rápida. Recomendamos Vercel:
+
+Método 1: Vía GitHub (Recomendado)
+
+Sube tu código a un repositorio en GitHub.
+
+Inicia sesión en Vercel y selecciona "Add New Project".
+
+Importa tu repositorio. Vercel detectará automáticamente que es un proyecto Angular y lo desplegará con un solo clic.
+
+Método 2: Vía Terminal (Rápido)
+
+Compila tu proyecto:
+
+ng build
+
+
+
+Instala Vercel CLI y despliega:
+
+npm i -g vercel
+vercel
+
+
+
+Sube tu código a un repositorio en GitHub.
+
+Inicia sesión en Vercel y selecciona "Add New Project".
+
+Importa tu repositorio. Vercel detectará automáticamente que es un proyecto Angular y lo desplegará con un solo clic.
+
+Método 2: Vía Terminal (Rápido)
+
+Compila tu proyecto:
+
+ng build
+
+
+Instala Vercel CLI y despliega:
+
+npm i -g vercel
+vercel
